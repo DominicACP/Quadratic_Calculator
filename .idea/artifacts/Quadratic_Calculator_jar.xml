@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Quadratic_Calculator:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Quadratic_Calculator_jar</output-path>
+    <root id="archive" name="Quadratic_Calculator.jar">
+      <element id="module-output" name="Quadratic_Calculator" />
+    </root>
+  </artifact>
+</component>
